@@ -9,8 +9,10 @@
 <br>
 
 ## Introduction
+```
 Can we win a zillion dollars tonight?
 algorithms inspired by primedice
+```
 
 <br>
 
@@ -35,7 +37,7 @@ The Plan to Win \$10,000+ to maximize our money, we want to set the "target numb
 ## Vulnerability Analysis
 The critical flaw lies in the initialization of the Python pseudo-random number generator (PRNG):
 
-```
+```Python
 with open("./serverseed", 'r') as f:
     random.seed(f.read())
 ```

@@ -9,7 +9,9 @@
 <br>
 
 ## Introduction
- A quirky 48-bit UofT stream taps through a WG-flavoured filter, leaving 80 bits of trace and a sealed flag. The blueprint is public; the hidden state is the dance you need to unravel.
+<pre style="white-space: pre-wrap;"><code>
+A quirky 48-bit UofT stream taps through a WG-flavoured filter, leaving 80 bits of trace and a sealed flag. The blueprint is public; the hidden state is the dance you need to unravel.
+</code></pre>
 
 <br>
 
@@ -45,7 +47,7 @@ After recovering the bits, we follow the key derivation process:Convert the list
 <br>
 
 Python code:
-```
+```Python
 import json
 from z3 import *
 from cryptography.hazmat.primitives.ciphers.aead import ChaCha20Poly1305

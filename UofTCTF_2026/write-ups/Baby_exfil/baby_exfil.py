@@ -23,4 +23,4 @@ decrypted_content = decrypt_xor(hex_payload, key)
 with open("recovered_image.png", "wb") as f:
     f.write(decrypted_content)
 
-print("Fichier récupéré : recovered_image.png")
+print("File recovered : recovered_image.png")

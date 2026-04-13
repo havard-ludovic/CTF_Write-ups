@@ -9,9 +9,11 @@
 <br>
 
 ## Introduction
+<pre style="white-space: pre-wrap;"><code>
 My friend said they always use the same starting word, can you help me find out what it is?
 
 Submit the sha256 hash of the ALL CAPS word wrapped in the flag format uoftctf{...}
+</code></pre>
 
 <br>
 
@@ -50,7 +52,7 @@ Wordle 1,336: ditty
 
 ## Final Exploit
 
-```
+```Python
 from collections import Counter
 
 # ===============================

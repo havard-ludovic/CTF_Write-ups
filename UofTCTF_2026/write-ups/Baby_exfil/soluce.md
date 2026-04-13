@@ -9,8 +9,9 @@
 <br>
 
 ## Introduction
-
+<pre style="white-space: pre-wrap;"><code>
 Team K&K has identified suspicious network activity on their machine. Fearing that a competing team may be attempting to steal confidential data through underhanded means, they need your help analyzing the network logs to uncover the truth.
+</code></pre>
 
 <br>
 
@@ -38,7 +39,7 @@ We scroll through the packets or search for other file transfers.
 At Frame 7560, we spot a very interesting GET request. The machine downloaded a Python script named ```JdRlPr1.py```.
 
 **Request in Frame 7560**:
-```
+```HTTP
 GET /JdRlPr1.py HTTP/1.1
 Host: 35.238.80.16:8000
 ...
@@ -48,7 +49,7 @@ Host: 35.238.80.16:8000
 
 We follow the HTTP Stream for this packet (```Right-click on the packet -> Follow -> HTTP Stream```), and we see the server responding with the actual source code!
 
-```
+```HTTP
 HTTP/1.0 200 OK
 ...
 import os
@@ -76,7 +77,7 @@ Analysis:
 
 Now that we have the Encrypted Payload (from the POST request) and the Key (from the GET request), we can reverse the process.
 
-```
+```Python
 def decrypt_xor(hex_data, key):
     # 1. Convert hexadecimal to bytes
     encrypted_data = bytes.fromhex(hex_data)

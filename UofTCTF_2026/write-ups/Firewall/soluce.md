@@ -9,8 +9,9 @@
 <br>
 
 ## Introduction
-
+```
 Free flag at /flag.html
+```
 
 <br>
 
@@ -23,7 +24,7 @@ The goal of this web challenge was to bypass an eBPF-based network firewall that
 
 The firewall is implemented as an eBPF program (firewall.c) attached to both ingress and egress TC (Traffic Control) hooks. Key observations:
 
-```
+```C
 #define KW_LEN 4
 static const char blocked_kw[KW_LEN] = "flag";
 static const char blocked_char = '%';
@@ -80,7 +81,7 @@ To bypass this, we use the Range: bytes=x-x HTTP header. This forces the server 
 
 ## Final Exploit
 
-```
+```Python
 import socket
 import time
 
